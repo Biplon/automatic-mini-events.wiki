@@ -1,0 +1,19 @@
+Create event:
+# Copy event.yml from ame/events folder.
+# Rename the file with the name of the event.
+# Change the values in the file.
+
+
+
+Create reward:
+# Copy reward.yml from ame/rewards folder.
+# Rename the file with the name of the event.
+# Change the values in the file.
+
+
+Reload flies:
+/amereloadevent
+
+Test event:
+/amestartevent eventname
+
