@@ -1,0 +1,10 @@
+
+Description: reload events
+Usage: /amereloadevent
+Permission: ame.admin
+Default: op
+
+Description: start event
+Usage: /amestartevent [eventname]
+Permission: ame.admin
+Default: op
