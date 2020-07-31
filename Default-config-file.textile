@@ -1,3 +1,4 @@
+<pre>
 general:
   #language
   lang: en_us
@@ -17,5 +18,6 @@ general:
   eventminplayer: false  
   #players that must by online if eventminplayer true
   eventminplayervalue: 20
+</pre>
 
 
