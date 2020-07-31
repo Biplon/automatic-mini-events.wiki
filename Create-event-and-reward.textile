@@ -17,3 +17,13 @@ Reload flies:
 Test event:
 /amestartevent eventname
 
+Event typs:
+killenemy
+harvest
+fishing
+
+Event start typ:
+day
+night
+all
+
