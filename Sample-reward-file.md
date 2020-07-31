@@ -1,3 +1,4 @@
+<pre>
 event:
   name: 'Zombie hunt'
 rewards:
@@ -13,3 +14,4 @@ rewards:
   #Place > 10
   11:
     '0': 'give %player% rotten_flesh 12'
+</pre>
