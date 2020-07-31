@@ -1,5 +1,5 @@
 **Manual**
-### Install and Config:
+### Install and config:
 **[Install](https://github.com/Biplon/automatic-mini-events/wiki/Install)<br/>**
 **[Commands and permissions](https://github.com/Biplon/automatic-mini-events/wiki/Commands-and-permissions)<br/>**
 **[Create event and reward](https://github.com/Biplon/automatic-mini-events/wiki/Create-event-and-reward)<br/>**
