@@ -6,5 +6,5 @@ Install:<br/>
 2. Change the config Value.
 3. Edit the deafult events and/or add new events.
 4. Restart Server.
-5. Fin
+5. Finished
 
