@@ -1,6 +1,6 @@
 
 Description: reload events rewards config langfile
-Usage: /amereloadevent
+Usage: /amereload
 Permission: ame.admin
 Default: op
 
