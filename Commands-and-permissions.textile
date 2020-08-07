@@ -8,3 +8,6 @@ Description: start event
 Usage: /amestartevent [eventname]
 Permission: ame.admin
 Default: op
+
+Description: show toplist last event
+Usage: /ametl
