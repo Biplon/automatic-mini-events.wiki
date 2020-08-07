@@ -12,7 +12,7 @@ Create reward:
 
 
 Reload flies:
-/amereloadevent
+/amereload
 
 Test event:
 /amestartevent eventname
