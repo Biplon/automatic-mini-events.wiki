@@ -1,3 +1,4 @@
+Placeholders only work in the specified lines
 <pre>
 rewardBagName: '§6Reward bag'
 rewardBagNamelore1: '§0Item: Reward bag'
