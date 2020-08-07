@@ -1,5 +1,5 @@
 
-Description: reload events reards config langfile
+Description: reload events rewards config langfile
 Usage: /amereloadevent
 Permission: ame.admin
 Default: op
