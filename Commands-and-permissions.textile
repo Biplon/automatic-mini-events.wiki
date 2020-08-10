@@ -11,3 +11,6 @@ Default: op
 
 Description: show toplist last event
 Usage: /ametl
+
+Description: show active event
+Usage: /ameshow
