@@ -1,4 +1,5 @@
-Placeholders only work in the specified lines<br/>
+Placeholders %timeleft% and %time% only work in the specified lines<br/>
+%eventname%  and /n works almost everywherebr/>
 changes on rewardBagNamelore1 & rewardBagName will break old Reward bags<br/>
 <pre>
 rewardBagName: '§6Reward bag'
