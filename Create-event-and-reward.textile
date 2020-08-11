@@ -9,6 +9,7 @@ Create reward:
 # Copy reward.yml from ame/rewards folder.
 # Rename the file with the name of the event.
 # Change the values in the file.
+# Reward name must be identical to event name
 
 
 Reload flies:
